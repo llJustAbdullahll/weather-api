@@ -4,8 +4,7 @@ A RESTful API built with Laravel that fetches weather data from the Visual Cross
 
 This project focuses on working with Third-Party APIs, Caching, Environment Variables, and Rate Limiting.
 
-Project Challenge: Weather API - roadmap.sh
-
+Project Challenge: https://roadmap.sh/projects/weather-api-wrapper-service
 ## Features
 
 - Fetch weather data for any city.
